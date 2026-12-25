@@ -104,20 +104,18 @@ export function CategoriesSection() {
           className="flex flex-wrap justify-center gap-4 md:gap-6 lg:gap-8 mb-8 md:mb-12"
         >
           {categories.map((category, index) => (
-            <motion.div key={category.id} variants={itemVariants} custom={index} className="flex flex-col items-center">
-              <Link href={`/shop/${category.slug}`} className="w-full">
-                <div className="group cursor-pointer flex flex-col items-center">
-                  <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 lg:w-40 lg:h-40 rounded-full overflow-hidden border-3 md:border-4 border-border group-hover:border-forest group-hover:shadow-lg transition-all duration-300 mb-3 md:mb-4 img-zoom-container">
-                    <img
-                      src={category.image}
-                      alt={category.name}
-                      className="w-full h-full object-cover img-zoom"
-                    />
-                  </div>
-                  <h3 className="text-center text-xs sm:text-sm md:text-base font-semibold text-foreground group-hover:text-forest transition-colors w-full">
-                    {category.name}
-                  </h3>
+            <motion.div key={category.id} variants={itemVariants} custom={index} className="flex flex-col items-center w-auto">
+              <Link href={`/shop/${category.slug}`} className="group cursor-pointer flex flex-col items-center w-full">
+                <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 lg:w-40 lg:h-40 rounded-full overflow-hidden border-3 md:border-4 border-border group-hover:border-forest group-hover:shadow-lg transition-all duration-300 mb-3 md:mb-4 img-zoom-container">
+                  <img
+                    src={category.image}
+                    alt={category.name}
+                    className="w-full h-full object-cover img-zoom"
+                  />
                 </div>
+                <h3 className="text-center text-xs sm:text-sm md:text-base font-semibold text-foreground group-hover:text-forest transition-colors">
+                  {category.name}
+                </h3>
               </Link>
             </motion.div>
           ))}
