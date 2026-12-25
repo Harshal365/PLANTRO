@@ -19,11 +19,11 @@ export function PlantCareEssential() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Image Side */}
             <div className="relative order-2 lg:order-1">
-              <div className="aspect-square rounded-3xl overflow-hidden bg-cream/50">
+              <div className="aspect-square rounded-3xl overflow-hidden bg-cream/50 flex items-center justify-center">
                 <img
                   src="/images/Moisture-meter.png"
                   alt="Plantro Soil Moisture, pH & Light Meter"
-                  className="w-full h-full object-contain p-8"
+                  className="w-full h-full object-contain p-6 md:p-8"
                 />
               </div>
               {/* Decorative elements */}
